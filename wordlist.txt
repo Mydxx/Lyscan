@@ -1,0 +1,91 @@
+# Common directories
+admin
+administrator
+backup
+bin
+config
+css
+data
+db
+docs
+download
+files
+images
+includes
+js
+lib
+logs
+media
+public
+static
+temp
+templates
+upload
+uploads
+# Common files
+index.html
+index.php
+robots.txt
+sitemap.xml
+README.md
+README.txt
+LICENSE
+package.json
+composer.json
+.gitignore
+.htaccess
+web.config
+# Admin panels
+admin
+admin.php
+admin/index.php
+admin/login.php
+admin/panel.php
+# Configuration files
+config.php
+settings.php
+config.json
+.env
+# Database files
+db.sql
+database.sql
+dump.sql
+backup.sql
+# Log files
+access.log
+error.log
+logs.txt
+# Backup files
+backup.zip
+backup.tar.gz
+backup.sql
+# API endpoints
+api
+api/v1
+api/v2
+api/doc
+api/docs
+# Testing files
+test
+tests
+test.php
+tests.php
+# Development files
+dev
+development
+# Security files
+security
+security.txt
+.htpasswd
+# Other common paths
+about
+contact
+login
+logout
+register
+profile
+dashboard
+panel
+cp
+control
+controlpanel
